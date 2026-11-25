@@ -1,0 +1,21 @@
+% largest loss over k, max_k log10 Vhat_k / Vol(A_S); written by make_block_figures.py
+% (x): worst first pick, for methods whose first step is an exact tie
+\begin{tabular}{@{}lrr@{}}
+\toprule
+method & Kahan & stairs\\
+\midrule
+block greedy (Alg.~\ref{alg:tensorqr}) & \textbf{0.00} & \textbf{0.56}\\
+block-Frobenius QRCP & 3.11 & 1.16\\
+\texttt{dgeqp3} on $[\operatorname{vec}(\mathbf A_1),\dots,\operatorname{vec}(\mathbf A_n)]$ & 3.11 & 1.75\\
+\addlinespace[2pt]
+\multicolumn{3}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}\\
+\quad first-slice, $\mathbf M=\mathbf I$ & 3.11 & 2.22\\
+\quad first-slice, $\mathbf M=$ DFT, DCT & 3.04 & 2.65\\
+\quad tube-norm, $\mathbf M=\mathbf I$ & 3.11 & 2.07\\
+\quad tube-norm, $\mathbf M=$ DFT & 3.11 & 1.96\\
+\quad tube-norm, $\mathbf M=$ DCT & 3.11 & 1.83\\
+\midrule
+random $k$-set (median) & 5.2 & 2.4\\
+greedy attains $\overline V_k$ & 15/15 & 7/15\\
+\bottomrule
+\end{tabular}

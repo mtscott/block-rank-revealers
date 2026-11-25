@@ -68,6 +68,7 @@ written as stated in the paper, one tensor operation per line, rather than for s
 | `blockrr.algorithm1(A, b, k)` | Algorithm 1, block QR with greedy pivoting |
 | `blockrr.core` | volumes (`log_vol_S`), `exhaustive` optimum and worst selection, `induced_block_order` |
 | `blockrr.starm_qr.starm_qr` | pivoted ⋆<sub>M</sub>-QR of the literature: unpivoted, first-slice, tube-norm; **M** = I, DFT, DCT, Haar |
+| `blockrr.block_pivot` | norm-based block pivoting that picks whole blocks: `block_fro_qrcp` (block QR, pivot = largest residual ‖C<sub>j</sub>‖<sub>F</sub><sup>2</sup>) and `vec_geqp3` (`dgeqp3` on [vec(**A**<sub>1</sub>), …, vec(**A**<sub>n</sub>)]) |
 | `blockrr.column.get(name)` | column-pivoted QR: `businger_golub`, `geqp3`, `hqrrp`, `cqrrpt`, `srrqr`, `rand_srrqr` |
 | `blockrr.problems` | Example 2.1, the ⌈k/b⌉-trap family, block Kahan, the block devil's stairs |
 | `blockrr.perdigao` | the Perdigão tower data: extraction and the three tower problems |
@@ -105,6 +106,15 @@ Businger–Golub, sRRQR, first-slice ⋆_M-QR with M = I, tube-norm ⋆_M-QR) is
 that rounding decides; `tiebreaks.py` runs these methods from every possible first pick,
 and the paper reports the median, with the best run counted in the best known volume.
 
+The block-respecting comparison (block greedy against block-Frobenius QRCP, `dgeqp3` on
+vectorized blocks and the pivoted ⋆<sub>M</sub>-QR rules, no column methods) has its own
+scripts, about 2 minutes without the Perdigão data:
+
+```bash
+python experiments/run_block_baselines.py [--npz data/perdigao_iop.npz] [--with-column]
+python experiments/make_block_figures.py   # figures/fig_block_*.{pdf,png}, tables/block_losses.tex
+```
+
 | output | in the paper |
 |---|---|
 | `figures/fig_sharp_limits.png` | loss of block greedy on the trap family and on Example 2.1, with and without the prior |
@@ -130,6 +140,7 @@ blockrr/
   tensor.py          the ⋆_M product; Algorithm 2 on the folded tensor, as written in the paper
   core.py            volumes, Algorithm 1, enumeration, references
   starm_qr.py        pivoted ⋆_M-QR factorizations of the literature
+  block_pivot.py     norm-based block pivoting: block-Frobenius QRCP, dgeqp3 on vec(A_j)
   column/            Businger–Golub, dgeqp3, HQRRP, CQRRPT, sRRQR, randomized sRRQR
   problems.py        synthetic test problems
   perdigao.py        Perdigão data: extraction and loading

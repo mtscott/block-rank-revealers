@@ -83,8 +83,10 @@ def _house(x: np.ndarray):
 
 
 def starm_qr(A: np.ndarray, b: int, *, transform_name: str = "DFT", rule: str = "tube_norm",
-             k: int | None = None, want_q: bool = False) -> dict:
+             k: int | None = None, want_q: bool = False, first: int | None = None) -> dict:
     """Pivoted (or unpivoted) *_M-QR of fold1(A) with a shared permutation.
+
+    ``first`` forces the first pivot (to replay an exact tie from every first pick).
 
     Returns dict(order, Rhat, Qhat (if want_q), M, rule, transform) where ``order`` is
     the full block order (the first k entries are the pivots chosen).
@@ -100,7 +102,9 @@ def starm_qr(A: np.ndarray, b: int, *, transform_name: str = "DFT", rule: str = 
     Q = np.repeat(np.eye(m, dtype=dtype)[:, :, None], b, axis=2) if want_q else None
     order = np.arange(n)
     for t in range(kk):
-        if rule == "none":
+        if t == 0 and first is not None:
+            p = int(first)
+        elif rule == "none":
             p = t
         else:
             res = np.abs(R[t:, t:, :]) ** 2

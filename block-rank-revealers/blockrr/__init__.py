@@ -15,13 +15,14 @@ their factors (see ``blockrr.algorithm2``).  ``check_algorithm2`` evaluates the 
 each variant satisfies.
 
 Submodules: ``core`` (volumes and references), ``tensor`` (the star_M product),
-``starm_qr`` (pivoted star_M-QR of the literature), ``column`` (column-pivoted QR methods),
+``starm_qr`` (pivoted star_M-QR of the literature), ``block_pivot``
+(norm-based block pivoting: block-Frobenius QRCP and dgeqp3 on vectorized blocks), ``column`` (column-pivoted QR methods),
 ``problems`` (synthetic test problems), ``sketching``, ``perdigao`` (the tower data).
 """
 
 __version__ = "1.0.0"
 
-from . import column, core, problems, sketching, starm_qr, tensor  # noqa: F401  (perdigao: import explicitly)
+from . import block_pivot, column, core, problems, sketching, starm_qr, tensor  # noqa: F401  (perdigao: import explicitly)
 from .algorithm2 import (VARIANTS, Algorithm2Result, algorithm2,  # noqa: F401
                          check_algorithm2, select_blocks)
 from .core import (augment, compress, exhaustive, induced_block_order,  # noqa: F401
@@ -39,4 +40,4 @@ def algorithm1(A, b, k):
 __all__ = ["algorithm1", "algorithm2", "select_blocks", "check_algorithm2", "VARIANTS",
            "Algorithm2Result", "augment", "compress", "exhaustive", "induced_block_order",
            "log_vol", "log_vol_S", "trajectory",
-           "column", "core", "problems", "sketching", "starm_qr", "tensor"]
+           "block_pivot", "column", "core", "problems", "sketching", "starm_qr", "tensor"]
