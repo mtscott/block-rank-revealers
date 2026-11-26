@@ -11,7 +11,9 @@ Reads results/block_baselines.json and writes
 Style, colours and fonts are those of make_figures.py.  Every method here picks whole
 blocks.  The two norm-based block rules take the orange that the column-pivoted methods had
 in the older figures: block-Frobenius QRCP solid, vec-dgeqp3 dashed.  A method whose first
-step is an exact tie is drawn as the median over first picks, with the range shaded.
+step is an exact tie is drawn as the median over first picks, with the range shaded on the
+synthetic problems; on Perdigão, where seven methods tie, the ranges are left out (as in
+make_figures.py) and the table gives the worst first pick.
 """
 from __future__ import annotations
 
@@ -72,7 +74,7 @@ def check_first_slice_coincide(S):
     assert np.allclose(m["first_slice|DFT"]["logvol"], m["first_slice|DCT"]["logvol"], atol=1e-9), S["key"]
 
 
-def panel(ax, S, title, *, ylim=None, shade_enumerated=False, methods=ORDER):
+def panel(ax, S, title, *, ylim=None, shade_enumerated=False, methods=ORDER, ranges=True):
     ks = np.array(S["ks"])
     med, lo, hi = gaps(S), gaps(S, "lo"), gaps(S, "hi")
     if shade_enumerated:
@@ -81,7 +83,7 @@ def panel(ax, S, title, *, ylim=None, shade_enumerated=False, methods=ORDER):
                 ax.axvspan(k - 0.5, k + 0.5, color="#f3f2ee", lw=0, zorder=-2)
     names = [nm for nm in methods if nm in med]
     for nm in names:
-        if nm in lo:
+        if ranges and nm in lo:
             ax.fill_between(ks, lo[nm], hi[nm], color=MF.STYLE[nm][0], alpha=0.13, lw=0, zorder=1)
     for i, nm in enumerate(names):
         MF.line(ax, ks, med[nm], nm, offset=i)
@@ -120,7 +122,7 @@ def fig_perdigao(D):
     fig, axs = plt.subplots(1, len(keys), figsize=(MF.TEXTWIDTH, 2.9), constrained_layout=True, squeeze=False)
     used = []
     for ax, key in zip(axs[0], keys):
-        used += panel(ax, D[key], titles[key], shade_enumerated=True)
+        used += panel(ax, D[key], titles[key], shade_enumerated=True, ranges=False)
     axs[0][0].set_ylabel(r"$\log_{10}\,\mathbb{V}\mathrm{ol}(\mathbf{A}_S)\,/\,\widehat{V}_k$")
     names = [n for n in ORDER if n in set(used)]
     fig.legend(handles=MF.handles(names, random=False, exact_shade=True), loc="outside lower center", ncol=3,

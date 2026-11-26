@@ -1,21 +1,21 @@
 % largest loss over k, max_k log10 Vhat_k / Vol(A_S); written by make_block_figures.py
 % (x): worst first pick, for methods whose first step is an exact tie
-\begin{tabular}{@{}lrr@{}}
+\begin{tabular}{@{}lrrrrr@{}}
 \toprule
-method & Kahan & stairs\\
+method & Kahan & stairs & (i) & (ii) & (iii)\\
 \midrule
-block greedy (Alg.~\ref{alg:tensorqr}) & \textbf{0.00} & \textbf{0.56}\\
-block-Frobenius QRCP & 3.11 & 1.16\\
-\texttt{dgeqp3} on $[\operatorname{vec}(\mathbf A_1),\dots,\operatorname{vec}(\mathbf A_n)]$ & 3.11 & 1.75\\
+block greedy (Alg.~\ref{alg:tensorqr}) & \textbf{0.00} & \textbf{0.56} & \textbf{0.23} & \textbf{0.25} & \textbf{0.11}\\
+block-Frobenius QRCP & 3.11 & 1.16 & 0.87 (1.47) & 0.78 (1.96) & 0.28 (0.60)\\
+\texttt{dgeqp3} on $[\operatorname{vec}(\mathbf A_1),\dots,\operatorname{vec}(\mathbf A_n)]$ & 3.11 & 1.75 & 1.42 (1.95) & 2.50 (4.05) & 0.63 (1.02)\\
 \addlinespace[2pt]
-\multicolumn{3}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}\\
-\quad first-slice, $\mathbf M=\mathbf I$ & 3.11 & 2.22\\
-\quad first-slice, $\mathbf M=$ DFT, DCT & 3.04 & 2.65\\
-\quad tube-norm, $\mathbf M=\mathbf I$ & 3.11 & 2.07\\
-\quad tube-norm, $\mathbf M=$ DFT & 3.11 & 1.96\\
-\quad tube-norm, $\mathbf M=$ DCT & 3.11 & 1.83\\
+\multicolumn{6}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}\\
+\quad first-slice, $\mathbf M=\mathbf I$ & 3.11 & 2.22 & 1.11 (1.83) & 1.88 (2.90) & 0.72 (1.03)\\
+\quad first-slice, $\mathbf M=$ DFT, DCT & 3.04 & 2.65 & 2.32 & 4.69 & 1.37\\
+\quad tube-norm, $\mathbf M=\mathbf I$ & 3.11 & 2.07 & 0.80 (1.39) & 1.11 (1.90) & 0.40 (0.74)\\
+\quad tube-norm, $\mathbf M=$ DFT & 3.11 & 1.96 & 1.03 (1.45) & 1.44 (2.01) & 0.43 (0.82)\\
+\quad tube-norm, $\mathbf M=$ DCT & 3.11 & 1.83 & 1.00 (1.64) & 1.32 (2.63) & 0.48 (0.75)\\
 \midrule
-random $k$-set (median) & 5.2 & 2.4\\
-greedy attains $\overline V_k$ & 15/15 & 7/15\\
+random $k$-set (median) & 5.2 & 2.4 & 8.7 & 11.6 & 3.8\\
+greedy attains $\overline V_k$ & 15/15 & 7/15 & 5/8 & 6/8 & 6/8\\
 \bottomrule
 \end{tabular}
