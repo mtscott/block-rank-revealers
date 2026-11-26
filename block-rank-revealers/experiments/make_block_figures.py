@@ -12,7 +12,7 @@ Style, colours and fonts are those of make_figures.py.  Every method here picks 
 blocks.  The two norm-based block rules take the orange that the column-pivoted methods had
 in the older figures: block-Frobenius QRCP solid, vec-dgeqp3 dashed.  A method whose first
 step is an exact tie is drawn as the median over first picks, with the range shaded on the
-synthetic problems; on Perdigão, where five methods tie, the ranges are left out (as in
+synthetic problems; on Perdigão, where three methods tie, the ranges are left out (as in
 make_figures.py) and the table gives the worst first pick.
 """
 from __future__ import annotations
@@ -48,17 +48,14 @@ MF.PLAIN.update({
     "first_slice|DCT": r"first-slice $\star_M$-QR, $M$ = DCT",
     "tube_norm|DCT": r"tube-norm $\star_M$-QR, $M$ = DCT",
 })
-ORDER = ["block greedy", "block-Frobenius QRCP", "vec-dgeqp3", "first_slice|I", "first_slice|DCT",
-         "tube_norm|I", "tube_norm|DCT"]
+ORDER = ["block greedy", "block-Frobenius QRCP", "vec-dgeqp3", "first_slice|DCT", "tube_norm|DCT"]
 TABLE_ROWS = [  # (method key, LaTeX label)
     ("block greedy", r"block greedy (Alg.~\ref{alg:tensorqr})"),
     ("block-Frobenius QRCP", r"block-Frobenius QRCP"),
     ("vec-dgeqp3", r"\texttt{dgeqp3} on $\operatorname{vec}(\mathbf A_j)$"),
-    (None, r"\multicolumn{%d}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}"),
-    ("first_slice|I", r"\quad first-slice, $\mathbf M=\mathbf I$"),
-    ("first_slice|DCT", r"\quad first-slice, $\mathbf M=$ DCT"),
-    ("tube_norm|I", r"\quad tube-norm, $\mathbf M=\mathbf I$"),
-    ("tube_norm|DCT", r"\quad tube-norm, $\mathbf M=$ DCT"),
+    (None, r"\multicolumn{%d}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations, $\mathbf M=$ DCT:}"),
+    ("first_slice|DCT", r"\quad first-slice~\cite{hao2013facial}"),
+    ("tube_norm|DCT", r"\quad tube-norm (Remark~\ref{rem:starM-allfaces})"),
 ]
 
 

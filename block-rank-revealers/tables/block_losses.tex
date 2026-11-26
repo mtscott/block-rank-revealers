@@ -10,11 +10,9 @@ block greedy (Alg.~\ref{alg:tensorqr}) & \textbf{0.00} & \textbf{0.56} & \textbf
 block-Frobenius QRCP & 3.11 & 1.16 & 0.87 (1.47) & 0.78 (1.96) & 0.28 (0.60)\\
 \texttt{dgeqp3} on $\operatorname{vec}(\mathbf A_j)$ & 3.11 & 1.75 & 1.42 (1.95) & 2.50 (4.05) & 0.63 (1.02)\\
 \addlinespace[2pt]
-\multicolumn{6}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}\\
-\quad first-slice, $\mathbf M=\mathbf I$ & 3.11 & 2.22 & 1.11 (1.83) & 1.88 (2.90) & 0.72 (1.03)\\
-\quad first-slice, $\mathbf M=$ DCT & 3.04 & 2.65 & 2.32 & 4.69 & 1.37\\
-\quad tube-norm, $\mathbf M=\mathbf I$ & 3.11 & 2.07 & 0.80 (1.39) & 1.11 (1.90) & 0.40 (0.74)\\
-\quad tube-norm, $\mathbf M=$ DCT & 3.11 & 1.83 & 1.00 (1.64) & 1.32 (2.63) & 0.48 (0.75)\\
+\multicolumn{6}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations, $\mathbf M=$ DCT:}\\
+\quad first-slice~\cite{hao2013facial} & 3.04 & 2.65 & 2.32 & 4.69 & 1.37\\
+\quad tube-norm (Remark~\ref{rem:starM-allfaces}) & 3.11 & 1.83 & 1.00 (1.64) & 1.32 (2.63) & 0.48 (0.75)\\
 \midrule
 random $k$-set (median) & 5.2 & 2.4 & 8.7 & 11.6 & 3.8\\
 worst $k$-set, $\underline V_k$ & 11.9 & 4.6 & 7.7$^{\dagger}$ & 10.9$^{\dagger}$ & 2.9$^{\dagger}$\\

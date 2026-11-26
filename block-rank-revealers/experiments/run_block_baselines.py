@@ -9,7 +9,7 @@ Methods (each returns a block order; the volume of its first k blocks is recorde
     block greedy            Algorithm 1 = Algorithm 2: argmax_j log det(C_j^T C_j)
     block-Frobenius QRCP    block QR, argmax_j ||C_j||_F^2 (block_pivot.block_fro_qrcp)
     vec-dgeqp3              dgeqp3 on [vec(A_1), ..., vec(A_n)] (block_pivot.vec_geqp3)
-    pivoted *_M-QR          first-slice and tube-norm pivoting, M = I and the DCT (starm_qr)
+    pivoted *_M-QR          first-slice and tube-norm pivoting, M = the DCT (starm_qr)
 
 C_j is the residual of block j after projecting out the blocks already chosen.  The
 column-pivoted methods of the older benchmark (which select a block when the first of its
@@ -95,7 +95,7 @@ METHODS = {
                    _fro2, "block-norm"),
 }
 for _rule in ("first_slice", "tube_norm"):
-    for _tn in ("I", "DCT"):   # the DCT is the real analogue of the DFT; the DFT is not run
+    for _tn in ("DCT",):   # the real analogue of the DFT; M = I and the DFT are not run
         METHODS[f"{_rule}|{_tn}"] = (*_starm(_rule, _tn), "starM")
 
 
