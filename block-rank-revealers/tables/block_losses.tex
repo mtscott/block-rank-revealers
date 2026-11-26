@@ -1,12 +1,14 @@
 % largest loss over k, max_k log10 Vhat_k / Vol(A_S); written by make_block_figures.py
 % (x): worst first pick, for methods whose first step is an exact tie
-\begin{tabular}{@{}lrrrrr@{}}
+\begin{tabular}{@{}lrr@{\hspace{1.6em}}rrr@{}}
 \toprule
+ & \multicolumn{2}{c}{synthetic (\S\ref{sec:exp-synthetic})} & \multicolumn{3}{c@{}}{Perdig\~ao (\S\ref{sec:exp-perdigao})}\\
+\cmidrule(r{1.6em}){2-3}\cmidrule(l){4-6}
 method & Kahan & stairs & (i) & (ii) & (iii)\\
 \midrule
 block greedy (Alg.~\ref{alg:tensorqr}) & \textbf{0.00} & \textbf{0.56} & \textbf{0.23} & \textbf{0.25} & \textbf{0.11}\\
 block-Frobenius QRCP & 3.11 & 1.16 & 0.87 (1.47) & 0.78 (1.96) & 0.28 (0.60)\\
-\texttt{dgeqp3} on $[\operatorname{vec}(\mathbf A_1),\dots,\operatorname{vec}(\mathbf A_n)]$ & 3.11 & 1.75 & 1.42 (1.95) & 2.50 (4.05) & 0.63 (1.02)\\
+\texttt{dgeqp3} on $\operatorname{vec}(\mathbf A_j)$ & 3.11 & 1.75 & 1.42 (1.95) & 2.50 (4.05) & 0.63 (1.02)\\
 \addlinespace[2pt]
 \multicolumn{6}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}\\
 \quad first-slice, $\mathbf M=\mathbf I$ & 3.11 & 2.22 & 1.11 (1.83) & 1.88 (2.90) & 0.72 (1.03)\\
@@ -16,6 +18,8 @@ block-Frobenius QRCP & 3.11 & 1.16 & 0.87 (1.47) & 0.78 (1.96) & 0.28 (0.60)\\
 \quad tube-norm, $\mathbf M=$ DCT & 3.11 & 1.83 & 1.00 (1.64) & 1.32 (2.63) & 0.48 (0.75)\\
 \midrule
 random $k$-set (median) & 5.2 & 2.4 & 8.7 & 11.6 & 3.8\\
+worst $k$-set, $\underline V_k$ & 11.9 & 4.6 & 7.7$^{\dagger}$ & 10.9$^{\dagger}$ & 2.9$^{\dagger}$\\
+\midrule
 greedy attains $\overline V_k$ & 15/15 & 7/15 & 5/8 & 6/8 & 6/8\\
 \bottomrule
 \end{tabular}

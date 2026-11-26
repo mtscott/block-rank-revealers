@@ -48,7 +48,7 @@ ORDER = ["block greedy", "block-Frobenius QRCP", "vec-dgeqp3", "first_slice|I", 
 TABLE_ROWS = [  # (method key, LaTeX label)
     ("block greedy", r"block greedy (Alg.~\ref{alg:tensorqr})"),
     ("block-Frobenius QRCP", r"block-Frobenius QRCP"),
-    ("vec-dgeqp3", r"\texttt{dgeqp3} on $[\operatorname{vec}(\mathbf A_1),\dots,\operatorname{vec}(\mathbf A_n)]$"),
+    ("vec-dgeqp3", r"\texttt{dgeqp3} on $\operatorname{vec}(\mathbf A_j)$"),
     (None, r"\multicolumn{%d}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}"),
     ("first_slice|I", r"\quad first-slice, $\mathbf M=\mathbf I$"),
     ("first_slice|DFT", r"\quad first-slice, $\mathbf M=$ DFT, DCT"),
@@ -131,14 +131,22 @@ def fig_perdigao(D):
 
 
 def table(D):
-    cols = [("kahan", "Kahan"), ("stairs", "stairs"), ("pmeans", "(i)"), ("pturb", "(ii)"), ("pbayes", "(iii)")]
-    cols = [c for c in cols if c[0] in D]
+    """tables/block_losses.tex in the layout of the paper's Table tab:exp-losses (the lines
+    between its %%BEGIN/%%END table:losses markers)."""
+    syn = [c for c in (("kahan", "Kahan"), ("stairs", "stairs")) if c[0] in D]
+    per = [c for c in (("pmeans", "(i)"), ("pturb", "(ii)"), ("pbayes", "(iii)")) if c[0] in D]
+    cols = syn + per
     nc = len(cols) + 1
     vals = {key: {nm: float(np.max(-g)) for nm, g in gaps(D[key]).items()} for key, _ in cols}
     worst_pick = {key: {nm: float(np.max(-g)) for nm, g in gaps(D[key], "lo").items()} for key, _ in cols}
     best = {key: min(v for nm, v in vals[key].items() if nm in dict(TABLE_ROWS)) for key, _ in cols}
-    lines = [r"\begin{tabular}{@{}l" + "r" * len(cols) + "@{}}", r"\toprule",
-             "method & " + " & ".join(lab for _, lab in cols) + r"\\", r"\midrule"]
+    gap = r"@{\hspace{1.6em}}" if syn and per else ""
+    lines = [r"\begin{tabular}{@{}l" + "r" * len(syn) + gap + "r" * len(per) + "@{}}", r"\toprule"]
+    if syn and per:
+        lines += [r" & \multicolumn{%d}{c}{synthetic (\S\ref{sec:exp-synthetic})} & "
+                  r"\multicolumn{%d}{c@{}}{Perdig\~ao (\S\ref{sec:exp-perdigao})}\\" % (len(syn), len(per)),
+                  r"\cmidrule(r{1.6em}){2-%d}\cmidrule(l){%d-%d}" % (len(syn) + 1, len(syn) + 2, nc)]
+    lines += ["method & " + " & ".join(lab for _, lab in cols) + r"\\", r"\midrule"]
     for nm, lab in TABLE_ROWS:
         if nm is None:
             lines.append(r"\addlinespace[2pt]")
@@ -155,9 +163,18 @@ def table(D):
             cells.append(s)
         lines.append(lab + " & " + " & ".join(cells) + r"\\")
     lines.append(r"\midrule")
-    rnd = [f"{float(np.max((np.array(D[k]['ref']['best_known']) - np.array(D[k]['ref']['random_median'])) / LN10)):.1f}"
-           for k, _ in cols]
-    lines.append(r"random $k$-set (median) & " + " & ".join(rnd) + r"\\")
+
+    def l10max(S, ref, mark_partial=False):
+        """max_k log10 Vhat_k / ref_k over the budgets where ref is known (dagger if not all)."""
+        bk = np.array(S["ref"]["best_known"])
+        r = S["ref"][ref]
+        idx = [i for i, x in enumerate(r) if x is not None]
+        v = max((bk[i] - r[i]) / LN10 for i in idx)
+        return f"{v:.1f}" + (r"$^{\dagger}$" if mark_partial and len(idx) < len(r) else "")
+    lines.append(r"random $k$-set (median) & " + " & ".join(l10max(D[k], "random_median") for k, _ in cols) + r"\\")
+    lines.append(r"worst $k$-set, $\underline V_k$ & "
+                 + " & ".join(l10max(D[k], "worst", True) for k, _ in cols) + r"\\")
+    lines.append(r"\midrule")
 
     def attained(S):
         opt = S["ref"]["optimum"]
