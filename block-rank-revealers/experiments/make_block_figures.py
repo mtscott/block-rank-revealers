@@ -12,7 +12,7 @@ Style, colours and fonts are those of make_figures.py.  Every method here picks 
 blocks.  The two norm-based block rules take the orange that the column-pivoted methods had
 in the older figures: block-Frobenius QRCP solid, vec-dgeqp3 dashed.  A method whose first
 step is an exact tie is drawn as the median over first picks, with the range shaded on the
-synthetic problems; on Perdigão, where seven methods tie, the ranges are left out (as in
+synthetic problems; on Perdigão, where five methods tie, the ranges are left out (as in
 make_figures.py) and the table gives the worst first pick.
 """
 from __future__ import annotations
@@ -36,24 +36,28 @@ MF.STYLE.update({
     "block-Frobenius QRCP": (MF.ORANGE, "s", "-", True, 7),
     "vec-dgeqp3": (MF.ORANGE, "D", (0, (4, 2)), False, 7),
     "dgeqp3 (first column of a block)": (MF.GRAY, "x", (0, (1, 1.2)), True, 2),
+    # the DCT takes the solid styles that the DFT had in make_figures.py (the DFT is not run)
+    "first_slice|DCT": MF.STYLE["first_slice|DFT"],
+    "tube_norm|DCT": MF.STYLE["tube_norm|DFT"],
 })
 MF.PLAIN.update({
     "block greedy": "block greedy (Alg. 1)",
     "block-Frobenius QRCP": r"block-Frobenius QRCP",
     "vec-dgeqp3": r"dgeqp3 on $[\mathrm{vec}(A_1),\dots,\mathrm{vec}(A_n)]$",
     "dgeqp3 (first column of a block)": "dgeqp3, first column of a block",
+    "first_slice|DCT": r"first-slice $\star_M$-QR, $M$ = DCT",
+    "tube_norm|DCT": r"tube-norm $\star_M$-QR, $M$ = DCT",
 })
-ORDER = ["block greedy", "block-Frobenius QRCP", "vec-dgeqp3", "first_slice|I", "first_slice|DFT",
-         "tube_norm|I", "tube_norm|DFT", "tube_norm|DCT"]
+ORDER = ["block greedy", "block-Frobenius QRCP", "vec-dgeqp3", "first_slice|I", "first_slice|DCT",
+         "tube_norm|I", "tube_norm|DCT"]
 TABLE_ROWS = [  # (method key, LaTeX label)
     ("block greedy", r"block greedy (Alg.~\ref{alg:tensorqr})"),
     ("block-Frobenius QRCP", r"block-Frobenius QRCP"),
     ("vec-dgeqp3", r"\texttt{dgeqp3} on $\operatorname{vec}(\mathbf A_j)$"),
     (None, r"\multicolumn{%d}{@{}l}{pivoted $\star_{\mathbf M}$-QR factorizations:}"),
     ("first_slice|I", r"\quad first-slice, $\mathbf M=\mathbf I$"),
-    ("first_slice|DFT", r"\quad first-slice, $\mathbf M=$ DFT, DCT"),
+    ("first_slice|DCT", r"\quad first-slice, $\mathbf M=$ DCT"),
     ("tube_norm|I", r"\quad tube-norm, $\mathbf M=\mathbf I$"),
-    ("tube_norm|DFT", r"\quad tube-norm, $\mathbf M=$ DFT"),
     ("tube_norm|DCT", r"\quad tube-norm, $\mathbf M=$ DCT"),
 ]
 
@@ -67,11 +71,6 @@ def gaps(S, field="logvol"):
     """log10 of (method volume / best known volume), per k (<= 0)."""
     bk = np.array(S["ref"]["best_known"])
     return {nm: (np.array(m[field]) - bk) / LN10 for nm, m in S["methods"].items() if field in m}
-
-
-def check_first_slice_coincide(S):
-    m = S["methods"]
-    assert np.allclose(m["first_slice|DFT"]["logvol"], m["first_slice|DCT"]["logvol"], atol=1e-9), S["key"]
 
 
 def panel(ax, S, title, *, ylim=None, shade_enumerated=False, methods=ORDER, ranges=True):
@@ -102,7 +101,6 @@ def fig_toy(D):
     used = []
     for ax, (key, title, yl) in zip(axs, [("kahan", r"(a) block Kahan, $c=1/4$, $b=4$", (-3.45, 0.15)),
                                           ("stairs", r"(b) block devil's stairs, $b=4$", (-2.85, 0.15))]):
-        check_first_slice_coincide(D[key])
         used += panel(ax, D[key], title, ylim=yl)
         if key == "kahan":
             MF._kahan_natural_order(ax, {"b": 4, "ks": D[key]["ks"]})
