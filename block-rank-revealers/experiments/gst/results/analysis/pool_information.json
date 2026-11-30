@@ -1,0 +1,64 @@
+{
+  "run": "results",
+  "spam": "ideal",
+  "num_params": 1548,
+  "ridge": 0.01,
+  "versions": {
+    "pygsti": "0.10.2.post1.dev214+g3ee9d9d91.develop.CLEAN",
+    "pygsti_commit": "1bff7707efa11c46952b97d9819ee0d3153c6d93",
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "torch": "2.15.0",
+    "cuda": false,
+    "device_name": "cpu"
+  },
+  "max_probability_difference_from_run": 2.3592239273284576e-16,
+  "groups": {
+    "all": {
+      "circuits": 15402,
+      "rank": 1530,
+      "eigenvalues_above_ridge": 1530,
+      "smallest_eigenvalue_in_range": 0.5516043807372903,
+      "largest_eigenvalue_outside_range": 7.459868375488675e-12,
+      "largest_eigenvalue": 539519.2665421776,
+      "log10_volume": 3032.368913900741
+    },
+    "candidates": {
+      "circuits": 13862,
+      "rank": 1530,
+      "eigenvalues_above_ridge": 1530,
+      "smallest_eigenvalue_in_range": 0.4497258437497466,
+      "largest_eigenvalue_outside_range": 2.1450980598133414e-11,
+      "largest_eigenvalue": 484942.1181394713,
+      "log10_volume": 2998.0784480920684
+    },
+    "simultaneous": {
+      "circuits": 7554,
+      "rank": 1530,
+      "eigenvalues_above_ridge": 1518,
+      "smallest_eigenvalue_in_range": 0.007147275695244948,
+      "largest_eigenvalue_outside_range": 2.5729994849270343e-11,
+      "largest_eigenvalue": 386123.3501603431,
+      "log10_volume": 2265.9199545416805
+    },
+    "mixed_edge": {
+      "circuits": 7848,
+      "rank": 1530,
+      "eigenvalues_above_ridge": 1530,
+      "smallest_eigenvalue_in_range": 0.12972518703534033,
+      "largest_eigenvalue_outside_range": 7.852176412039817e-12,
+      "largest_eigenvalue": 267630.50711055205,
+      "log10_volume": 2652.446007438373
+    }
+  },
+  "block_ranks": {
+    "simultaneous": {
+      "3": 2571,
+      "4": 4983
+    },
+    "mixed_edge": {
+      "7": 7848
+    }
+  }
+}

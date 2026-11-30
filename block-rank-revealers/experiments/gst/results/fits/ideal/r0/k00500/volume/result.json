@@ -1,0 +1,37 @@
+{
+  "state": "done",
+  "spam": "ideal",
+  "replicate": 0,
+  "budget": 500,
+  "rule": "volume",
+  "num_params": 1548,
+  "stage_sizes": [
+    500
+  ],
+  "seconds_fit": 248.9,
+  "device": "cuda:0",
+  "parameter_norm": 0.20529953133906562,
+  "optimizer_messages": [
+    "Maximum iterations (100) exceeded",
+    "Maximum iterations (100) exceeded"
+  ],
+  "optimizations_at_iteration_cap": 2,
+  "heldout_tvd_mean": 0.002403458966665921,
+  "heldout_tvd_median": 0.0019503697506605235,
+  "heldout_tvd_max": 0.019567450500440134,
+  "design_tvd_mean": 0.00482048377019585,
+  "unselected_tvd_mean": 0.0024092370189715373,
+  "two_delta_logl": 2829.3000623694893,
+  "dof": 1952,
+  "min_fitted_probability": 3.3455314695302138e-09,
+  "heldout_tvd_mean_simultaneous": 0.0020208349464213306,
+  "heldout_tvd_mean_mixed_edge": 0.0027782141124581814,
+  "heldout_tvd_mean_L1": 0.0011992032127479872,
+  "heldout_tvd_mean_L2": 0.0014499332365963508,
+  "heldout_tvd_mean_L4": 0.0017197531652312044,
+  "heldout_tvd_mean_L8": 0.002002329876285898,
+  "heldout_tvd_mean_L16": 0.0029973714654316116,
+  "heldout_tvd_mean_L32": 0.004703365632206758,
+  "seconds_evaluate": 4.2,
+  "finished": "2026-11-30 02:16:25"
+}

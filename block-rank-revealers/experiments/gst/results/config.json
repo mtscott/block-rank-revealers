@@ -1,0 +1,116 @@
+{
+  "preset": "main",
+  "max_length": 32,
+  "stitch_seed": 1234,
+  "mixed": {
+    "random_germs_per_length": 24,
+    "random_germ_lengths": [
+      3,
+      4
+    ],
+    "pairs_per_germ_power": 24,
+    "germ_seed": 20261130,
+    "pair_seed": 20261131
+  },
+  "pool_subsample": null,
+  "pool_subsample_seed": 20261129,
+  "holdout": {
+    "fraction": 0.1,
+    "seed": 20261132
+  },
+  "design_point": {
+    "scale": 0.001,
+    "seed": 2026
+  },
+  "ridge": 0.01,
+  "spam_cases": [
+    "ideal"
+  ],
+  "rules": [
+    "volume",
+    "frobenius",
+    "shortest",
+    "random0",
+    "random1"
+  ],
+  "budgets": [
+    250,
+    500,
+    1000,
+    2000,
+    3000,
+    4000
+  ],
+  "order_seed": 20261133,
+  "greedy_refresh": 250,
+  "truth": {
+    "replicates": 2,
+    "seed": 20261134,
+    "relative_HS_contribution": [
+      0.5,
+      0.5
+    ],
+    "infidelity": {
+      "Gi": 0.001,
+      "Gxpi2": 0.001,
+      "Gypi2": 0.001,
+      "Gii": 0.001,
+      "Gcnot": 0.01
+    }
+  },
+  "shots": 4000,
+  "data_seed": 20261135,
+  "fits": [
+    {
+      "replicate": 0,
+      "budgets": [
+        250,
+        500,
+        1000,
+        2000,
+        3000,
+        4000
+      ],
+      "rules": [
+        "volume",
+        "frobenius",
+        "shortest",
+        "random0",
+        "random1"
+      ]
+    },
+    {
+      "replicate": 1,
+      "budgets": [
+        250,
+        500,
+        1000,
+        2000
+      ],
+      "rules": [
+        "volume",
+        "frobenius",
+        "shortest",
+        "random0",
+        "random1"
+      ]
+    },
+    {
+      "replicate": 1,
+      "budgets": [
+        3000
+      ],
+      "rules": [
+        "volume",
+        "frobenius"
+      ]
+    }
+  ],
+  "fit": {
+    "maxiter": 100,
+    "maxfev": 100,
+    "tol": 1e-06,
+    "min_outcomes_per_parameter": 1.0
+  },
+  "jacobian_chunk": 1024
+}
