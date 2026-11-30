@@ -1,0 +1,1516 @@
+{
+  "run": "results",
+  "updated": "2026-11-30 12:55:04",
+  "preset": "main",
+  "counts": {
+    "done": 52,
+    "failed": 0,
+    "running": 0,
+    "pending": 0
+  },
+  "stages": [
+    {
+      "stage": "design",
+      "state": "done",
+      "finished": "2026-11-30 01:48:10",
+      "seconds": 230.6
+    },
+    {
+      "stage": "data ideal r0",
+      "state": "done",
+      "finished": "2026-11-30 01:49:17",
+      "seconds": 14.6,
+      "num_params": 1548,
+      "min_probability": 4.843257895559241e-09,
+      "parameter_norm": 0.20493901531919198,
+      "empirical_tvd_mean": 0.013072909028287377
+    },
+    {
+      "stage": "data ideal r1",
+      "state": "done",
+      "finished": "2026-11-30 01:49:21",
+      "seconds": 4.1,
+      "num_params": 1548,
+      "min_probability": 4.935602577497841e-09,
+      "parameter_norm": 0.2049390153191919,
+      "empirical_tvd_mean": 0.012936970959754551
+    }
+  ],
+  "fits": [
+    {
+      "index": 0,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 250,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 01:54:34",
+      "seconds_fit": 261.1,
+      "seconds_evaluate": 3.9,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1125.8386497375116,
+      "dof": 202,
+      "heldout_tvd_mean": 0.003462246153802676,
+      "design_tvd_mean": 0.006701881595327939,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 1,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 250,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 01:58:47",
+      "seconds_fit": 248.4,
+      "seconds_evaluate": 4.1,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1220.6676181761336,
+      "dof": 202,
+      "heldout_tvd_mean": 0.00407482976084323,
+      "design_tvd_mean": 0.006445842618711277,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 2,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 250,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 02:03:55",
+      "seconds_fit": 303.4,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        248,
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1315.4845837818748,
+      "dof": 202,
+      "heldout_tvd_mean": 0.02529981580104833,
+      "design_tvd_mean": 0.004148290073958004,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 3,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 250,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 02:08:03",
+      "seconds_fit": 242.8,
+      "seconds_evaluate": 4.4,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1281.16678805521,
+      "dof": 202,
+      "heldout_tvd_mean": 0.006161796557633901,
+      "design_tvd_mean": 0.004672609547552495,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 4,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 250,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 02:12:12",
+      "seconds_fit": 244.2,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1299.6769339707214,
+      "dof": 202,
+      "heldout_tvd_mean": 0.006104475963770769,
+      "design_tvd_mean": 0.005029261685425203,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 5,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 500,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 02:16:25",
+      "seconds_fit": 248.9,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2829.3000623694893,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.002403458966665921,
+      "design_tvd_mean": 0.00482048377019585,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 6,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 500,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 02:20:42",
+      "seconds_fit": 251.6,
+      "seconds_evaluate": 4.1,
+      "stage_sizes": [
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2804.436353872952,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.002396632027129181,
+      "design_tvd_mean": 0.004615548480232214,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 7,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 500,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 02:27:20",
+      "seconds_fit": 393.2,
+      "seconds_evaluate": 4.4,
+      "stage_sizes": [
+        328,
+        490,
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2938.722813568441,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.015610236829234384,
+      "design_tvd_mean": 0.0028915862008590124,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 8,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 500,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 02:34:20",
+      "seconds_fit": 414.1,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        315,
+        408,
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2964.2335023694877,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.0035892268624352864,
+      "design_tvd_mean": 0.0032272642839874053,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 9,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 500,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 02:41:48",
+      "seconds_fit": 442.8,
+      "seconds_evaluate": 4.4,
+      "stage_sizes": [
+        301,
+        404,
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2990.930847348701,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.003711326233054489,
+      "design_tvd_mean": 0.003465487249653776,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 10,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 1000,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 02:48:16",
+      "seconds_fit": 382.3,
+      "seconds_evaluate": 4.6,
+      "stage_sizes": [
+        296,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6373.263901789616,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.0015960585013242345,
+      "design_tvd_mean": 0.0032492729688133326,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 11,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 1000,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 02:54:14",
+      "seconds_fit": 352.7,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        311,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6359.867128135773,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.001682090970508974,
+      "design_tvd_mean": 0.0032636454075654865,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 12,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 1000,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 02:59:14",
+      "seconds_fit": 294.5,
+      "seconds_evaluate": 3.9,
+      "stage_sizes": [
+        627,
+        947,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6244.648623243105,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.009001864415270792,
+      "design_tvd_mean": 0.002247288540550104,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 13,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 1000,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 03:10:58",
+      "seconds_fit": 699.1,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        259,
+        433,
+        636,
+        814,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6365.389778272015,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.002765655667536451,
+      "design_tvd_mean": 0.002525255476608144,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 6
+    },
+    {
+      "index": 14,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 1000,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 03:21:23",
+      "seconds_fit": 619.4,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        248,
+        405,
+        603,
+        800,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6329.145274256638,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.0026297632876454732,
+      "design_tvd_mean": 0.002604383570608997,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 5
+    },
+    {
+      "index": 15,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 2000,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 03:29:14",
+      "seconds_fit": 465.1,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        352,
+        961,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13359.908999312476,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.001257167600148578,
+      "design_tvd_mean": 0.002331643815580061,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 16,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 2000,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 03:38:01",
+      "seconds_fit": 522.6,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        361,
+        962,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13298.63262162987,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.001208815080469648,
+      "design_tvd_mean": 0.002309787547245647,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 17,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 2000,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 03:43:53",
+      "seconds_fit": 346.0,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        1191,
+        1755,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13006.073046895573,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.006198935658579321,
+      "design_tvd_mean": 0.001768981498002226,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 18,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 2000,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 03:55:57",
+      "seconds_fit": 719.2,
+      "seconds_evaluate": 4.4,
+      "stage_sizes": [
+        370,
+        517,
+        869,
+        1264,
+        1629,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13265.32210530664,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.0019351669160018697,
+      "design_tvd_mean": 0.0018989832789669204,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 19,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 2000,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 04:10:03",
+      "seconds_fit": 840.3,
+      "seconds_evaluate": 4.6,
+      "stage_sizes": [
+        327,
+        479,
+        820,
+        1222,
+        1596,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13277.9691683846,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.001928436744933937,
+      "design_tvd_mean": 0.0019413846523305286,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 7
+    },
+    {
+      "index": 20,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 3000,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 04:19:08",
+      "seconds_fit": 538.8,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        237,
+        769,
+        1642,
+        3000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 20253.34674471188,
+      "dof": 19452,
+      "heldout_tvd_mean": 0.0010381314079101524,
+      "design_tvd_mean": 0.0018182605423013194,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 21,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 3000,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 04:28:38",
+      "seconds_fit": 564.6,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        248,
+        776,
+        1644,
+        3000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 20249.422210075172,
+      "dof": 19452,
+      "heldout_tvd_mean": 0.0010355043157119726,
+      "design_tvd_mean": 0.0018305867782487499,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 22,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 3000,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 04:34:45",
+      "seconds_fit": 361.2,
+      "seconds_evaluate": 4.4,
+      "stage_sizes": [
+        1630,
+        2333,
+        3000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 20019.191049320798,
+      "dof": 19452,
+      "heldout_tvd_mean": 0.0045168521983720246,
+      "design_tvd_mean": 0.0014563806495846443,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 23,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 3000,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 04:48:59",
+      "seconds_fit": 847.5,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        530,
+        757,
+        1278,
+        1842,
+        2410,
+        3000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 20131.438915178078,
+      "dof": 19452,
+      "heldout_tvd_mean": 0.001567510349966204,
+      "design_tvd_mean": 0.0015805999871085418,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 6
+    },
+    {
+      "index": 24,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 3000,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 05:02:31",
+      "seconds_fit": 807.5,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        490,
+        719,
+        1239,
+        1830,
+        2401,
+        3000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 20030.789705399693,
+      "dof": 19452,
+      "heldout_tvd_mean": 0.001662835658551579,
+      "design_tvd_mean": 0.0016841372122679175,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 6
+    },
+    {
+      "index": 25,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 4000,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 05:12:48",
+      "seconds_fit": 611.6,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        470,
+        1289,
+        2368,
+        4000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 27184.587306601246,
+      "dof": 26452,
+      "heldout_tvd_mean": 0.0009228921574808122,
+      "design_tvd_mean": 0.0015422415805495526,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 26,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 4000,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 05:22:07",
+      "seconds_fit": 554.1,
+      "seconds_evaluate": 4.4,
+      "stage_sizes": [
+        473,
+        1293,
+        2369,
+        4000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 27153.274518470476,
+      "dof": 26452,
+      "heldout_tvd_mean": 0.0009228985006415593,
+      "design_tvd_mean": 0.0015445432409246453,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 27,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 4000,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 05:29:33",
+      "seconds_fit": 440.1,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        2043,
+        2826,
+        3998,
+        4000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 26984.930948255787,
+      "dof": 26452,
+      "heldout_tvd_mean": 0.003196575810727091,
+      "design_tvd_mean": 0.0011629411336762977,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 28,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 4000,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 05:43:52",
+      "seconds_fit": 853.1,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        707,
+        1013,
+        1701,
+        2436,
+        3204,
+        4000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 27161.041624411013,
+      "dof": 26452,
+      "heldout_tvd_mean": 0.001396695404877737,
+      "design_tvd_mean": 0.0013900883868950497,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 6
+    },
+    {
+      "index": 29,
+      "spam": "ideal",
+      "replicate": 0,
+      "budget": 4000,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 05:57:14",
+      "seconds_fit": 796.7,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        681,
+        985,
+        1671,
+        2456,
+        3216,
+        4000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 26892.238699605132,
+      "dof": 26452,
+      "heldout_tvd_mean": 0.0015141734157423708,
+      "design_tvd_mean": 0.0015187316366766584,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 5
+    },
+    {
+      "index": 30,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 250,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 06:01:18",
+      "seconds_fit": 237.5,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1119.4447202793117,
+      "dof": 202,
+      "heldout_tvd_mean": 0.003256108523807964,
+      "design_tvd_mean": 0.006358922748246413,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 31,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 250,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 06:04:15",
+      "seconds_fit": 171.2,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 31759.17982136062,
+      "dof": 202,
+      "heldout_tvd_mean": 0.09532981592803566,
+      "design_tvd_mean": 0.04020061744085855,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 1
+    },
+    {
+      "index": 32,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 250,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 06:09:22",
+      "seconds_fit": 301.4,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        248,
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1216.930031151631,
+      "dof": 202,
+      "heldout_tvd_mean": 0.02620901133523869,
+      "design_tvd_mean": 0.003758834540559049,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 33,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 250,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 06:13:27",
+      "seconds_fit": 239.8,
+      "seconds_evaluate": 4.1,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1259.356757361491,
+      "dof": 202,
+      "heldout_tvd_mean": 0.005845674559280865,
+      "design_tvd_mean": 0.00472387793303943,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 34,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 250,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 06:17:38",
+      "seconds_fit": 246.1,
+      "seconds_evaluate": 3.8,
+      "stage_sizes": [
+        250
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 1233.7164524936513,
+      "dof": 202,
+      "heldout_tvd_mean": 0.006226721806651251,
+      "design_tvd_mean": 0.004796201113744591,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 35,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 500,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 06:21:58",
+      "seconds_fit": 253.1,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2760.383991771294,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.002402566278494737,
+      "design_tvd_mean": 0.004876309261411483,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 36,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 500,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 06:26:18",
+      "seconds_fit": 253.1,
+      "seconds_evaluate": 4.4,
+      "stage_sizes": [
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2640.73002136945,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.0024612972764192697,
+      "design_tvd_mean": 0.00488067620612387,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 37,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 500,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 06:31:23",
+      "seconds_fit": 299.4,
+      "seconds_evaluate": 4.9,
+      "stage_sizes": [
+        328,
+        490,
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2934.1960946587033,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.01417084318599233,
+      "design_tvd_mean": 0.002879271500301316,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 38,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 500,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 06:39:14",
+      "seconds_fit": 465.9,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        315,
+        408,
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2843.2898715447072,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.003609630055425353,
+      "design_tvd_mean": 0.003196402232694489,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 39,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 500,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 06:46:17",
+      "seconds_fit": 417.3,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        301,
+        404,
+        500
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 2933.0098471600722,
+      "dof": 1952,
+      "heldout_tvd_mean": 0.003889071748341059,
+      "design_tvd_mean": 0.0035654893644887623,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 40,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 1000,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 06:52:14",
+      "seconds_fit": 351.9,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        296,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6053.502590736647,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.0017852411420048154,
+      "design_tvd_mean": 0.003496808391298502,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 41,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 1000,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 06:57:51",
+      "seconds_fit": 332.3,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        311,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6083.793247824344,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.0017794349988005354,
+      "design_tvd_mean": 0.00352807651099201,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 42,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 1000,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 07:04:18",
+      "seconds_fit": 382.7,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        627,
+        947,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6276.851847952319,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.00866603749348751,
+      "design_tvd_mean": 0.002170561551079003,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 43,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 1000,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 07:15:33",
+      "seconds_fit": 669.8,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        259,
+        433,
+        636,
+        814,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6281.8894399264955,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.002502591860273078,
+      "design_tvd_mean": 0.002317447531996632,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 5
+    },
+    {
+      "index": 44,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 1000,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 07:26:10",
+      "seconds_fit": 633.1,
+      "seconds_evaluate": 4.3,
+      "stage_sizes": [
+        248,
+        405,
+        603,
+        800,
+        1000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 6273.920538654094,
+      "dof": 5452,
+      "heldout_tvd_mean": 0.002759743955492305,
+      "design_tvd_mean": 0.002648780347822183,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 5
+    },
+    {
+      "index": 45,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 2000,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 07:34:06",
+      "seconds_fit": 470.6,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        352,
+        961,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13007.622024987242,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.001290721300801018,
+      "design_tvd_mean": 0.0024438027622984038,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 46,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 2000,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 07:41:59",
+      "seconds_fit": 468.8,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        361,
+        962,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13027.251275550556,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.0012843368745769452,
+      "design_tvd_mean": 0.0024362495351473493,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 3
+    },
+    {
+      "index": 47,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 2000,
+      "rule": "shortest",
+      "state": "done",
+      "finished": "2026-11-30 07:47:55",
+      "seconds_fit": 350.5,
+      "seconds_evaluate": 4.7,
+      "stage_sizes": [
+        1191,
+        1755,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 12997.47152196936,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.005093184758818872,
+      "design_tvd_mean": 0.0015869277182030566,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 2
+    },
+    {
+      "index": 48,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 2000,
+      "rule": "random0",
+      "state": "done",
+      "finished": "2026-11-30 08:00:27",
+      "seconds_fit": 747.7,
+      "seconds_evaluate": 4.5,
+      "stage_sizes": [
+        370,
+        517,
+        869,
+        1264,
+        1629,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 13086.509766268318,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.0018350012151256928,
+      "design_tvd_mean": 0.0017742909252428539,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 6
+    },
+    {
+      "index": 49,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 2000,
+      "rule": "random1",
+      "state": "done",
+      "finished": "2026-11-30 08:12:25",
+      "seconds_fit": 713.0,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        327,
+        479,
+        820,
+        1222,
+        1596,
+        2000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 12956.123283509636,
+      "dof": 12452,
+      "heldout_tvd_mean": 0.0018748148688108347,
+      "design_tvd_mean": 0.0019176730270481876,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 6
+    },
+    {
+      "index": 50,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 3000,
+      "rule": "volume",
+      "state": "done",
+      "finished": "2026-11-30 08:21:34",
+      "seconds_fit": 544.1,
+      "seconds_evaluate": 4.7,
+      "stage_sizes": [
+        237,
+        769,
+        1642,
+        3000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 19997.431984668077,
+      "dof": 19452,
+      "heldout_tvd_mean": 0.0011529995774373159,
+      "design_tvd_mean": 0.0019619135993403005,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 4
+    },
+    {
+      "index": 51,
+      "spam": "ideal",
+      "replicate": 1,
+      "budget": 3000,
+      "rule": "frobenius",
+      "state": "done",
+      "finished": "2026-11-30 08:30:47",
+      "seconds_fit": 548.5,
+      "seconds_evaluate": 4.2,
+      "stage_sizes": [
+        248,
+        776,
+        1644,
+        3000
+      ],
+      "num_params": 1548,
+      "two_delta_logl": 19996.19243427656,
+      "dof": 19452,
+      "heldout_tvd_mean": 0.00114370994800882,
+      "design_tvd_mean": 0.001944496997279265,
+      "optimizer_messages": [
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Maximum iterations (100) exceeded",
+        "Both actual and predicted relative reductions in the sum of squares are at most 1e-06"
+      ],
+      "optimizations_at_iteration_cap": 4
+    }
+  ],
+  "notes": []
+}

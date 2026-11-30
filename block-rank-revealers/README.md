@@ -132,6 +132,14 @@ The tables are LaTeX fragments that use the paper's cross-reference macros
 each is also written as a vector PDF. They use Latin Modern when a TeX installation
 provides it.
 
+### Gate set tomography
+
+The experiment of the paper's section "Circuit selection for gate set tomography" has its
+own directory, [`experiments/gst`](experiments/gst), because it needs pyGSTi at a specific
+commit, PyTorch, and several hours on a GPU. The README there gives the pyGSTi commit, the
+commands and the artifacts. `experiments/gst/results` holds the output of our run, including
+the paper's figure (`analysis/fig_gst_heldout.png`) and the rows of its table.
+
 ## Layout
 
 ```
@@ -146,6 +154,7 @@ blockrr/
   perdigao.py        Perdigão data: extraction and loading
   sketching.py       sketching operators
 experiments/         scripts that produce results/, figures/ and tables/
+experiments/gst/     the gate set tomography experiment: scripts, README, results of our run
 results/ figures/ tables/   outputs of our runs
 tests/               pytest suite
 data/                where the Perdigão data go (not included)
