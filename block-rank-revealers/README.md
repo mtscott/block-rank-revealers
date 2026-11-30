@@ -137,8 +137,7 @@ Figure 5 exists in two versions. `make_figures.py` writes `figures/fig_bayes_bou
 with the best volume found in [the earlier benchmark](#the-earlier-benchmark), and
 `block_bayes_bounds.py` writes `figures/fig_block_bayes_bounds.png` with the best volume
 found in `results/block_baselines.json`. The two differ only at 13 and 14 towers, by at most
-0.03 orders of magnitude. The paper's copy has the curves of the first. Its legend cites the
-paper's theorem and equation numbers, where both files here cite those of an earlier draft.
+0.03 orders of magnitude. The paper's copy is the first.
 
 `tables/block_losses.tex` is a LaTeX fragment that uses the paper's labels, except in its
 row for block greedy. That row cites `alg:tensorqr`, the label of the earlier Algorithm 2,
@@ -146,16 +145,16 @@ where the paper's copy cites `alg:blockqr`. The figures are written as 600 dpi P
 the paper includes, and as vector PDFs. They use Latin Modern when a TeX installation
 provides it.
 
-### Figure 1
+### Figures 1 and 5
 
 ```bash
-python experiments/make_figures.py      # figures/fig_sharp_limits.png, among others
+python experiments/make_figures.py      # figures/fig_sharp_limits.png and fig_bayes_bounds.png, among others
 ```
 
 `make_figures.py` redraws the figures of the earlier benchmark from `results/analysis.json`,
-and the paper still uses one of them. `fig_sharp_limits.png` shows the loss of block greedy
-on the trap family and on Example 3.5, with and without a prior. `analysis.py` computes the
-sweeps behind it.
+and the paper still uses two of them. `fig_sharp_limits.png` is Figure 1, the loss of block
+greedy on the trap family and on Example 3.5, with and without a prior; `analysis.py`
+computes the sweeps behind it. `fig_bayes_bounds.png` is Figure 5.
 
 ### Gate set tomography (Section 5.3)
 
@@ -250,8 +249,8 @@ possible first pick.
 | `figures/fig_sharp_limits.png` | loss of block greedy on the trap family and on the 6 × 6 example, which the code calls Example 2.1 and the paper Example 3.5, with and without the prior; now Figure 1 of the paper |
 | `figures/fig_toy_gaps.png`, `tables/losses.tex` | block greedy, the column methods and the pivoted ⋆<sub>M</sub>-QR factorizations (**M** = I, DFT, DCT) on block Kahan, with the loss of the natural order (blocks 1, …, k) dashed, and the devil's stairs (and the Perdigão columns of the table) |
 | `figures/fig_perdigao_gaps.png`, `figures/fig_perdigao_map.png` | the same methods on the Perdigão tower problems |
-| `figures/fig_bayes_bounds.png`, `tables/bounds.tex` | the lower bounds against the worst case, Bayesian problem; see Figure 5 above |
-| `figures/fig_starm_checks.png` | the three instantiations of Algorithm 2 on the 18 × 6 × 3 example of `experiments/tensorqr_notebook.ipynb`: residual of the factorization identity and loss of orthogonality for every tubal column, and the structure of R̃ in (a) and (c) |
+| `figures/fig_bayes_bounds.png`, `tables/bounds.tex` | the lower bounds against the worst case, Bayesian problem; the figure is now Figure 5 of the paper |
+| `figures/fig_starm_checks.png` | the three instantiations of Algorithm 2 on the 18 × 6 × 3 example of `experiments/tensorqr_notebook.ipynb`: residual of the factorization identity and loss of orthogonality for every tubal column |
 | `tables/sketch.tex` | block greedy on a sketch of the Perdigão problems |
 | `tables/sketch_trap.tex` | Example 2.1 on Gaussian sketches with 12 to 768 rows |
 | `tables/tensor.tex` | Algorithm 2 (a)–(c) and the ⋆<sub>M</sub>-QR methods on the trap family and the devil's stairs, with and without sketching |
