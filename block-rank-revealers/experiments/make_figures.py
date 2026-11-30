@@ -336,11 +336,11 @@ def fig_sharp(D):
 
 # ---------------------------------------------------------------- bounds
 
-BOUNDS = [  # key, label, colour, linestyle; numbering of Theorem 2.5 in the manuscript
-    ("b9", r"(11)", VIOLET_RAMP[0], "-"),                                  # Vbar_k / Vbar_q
-    ("b10", r"(12)", VIOLET_RAMP[1], (0, (6, 1.5))),                        # Vbar_k / prod v_[j]
-    ("b11", r"(13), $\overline{V}_k/\Phi_r(\alpha\mathbf{X})$", VIOLET_RAMP[2], (0, (3, 1.5))),
-    ("ci", r"(13), $\Lambda^{-r}\,\overline{V}_k$", VIOLET_RAMP[4], (0, (5, 1.5, 1, 1.5))),
+BOUNDS = [  # key, label, colour, linestyle; numbering of Theorem 3.3 in the manuscript
+    ("b9", r"(9)", VIOLET_RAMP[0], "-"),                                  # Vbar_k / Vbar_q
+    ("b10", r"(10)", VIOLET_RAMP[1], (0, (6, 1.5))),                        # Vbar_k / prod v_[j]
+    ("b11", r"(11), $\overline{V}_k/\Phi_d(\alpha\mathbf{X})$", VIOLET_RAMP[2], (0, (3, 1.5))),
+    ("ci", r"(11), $\Lambda^{-d}\,\overline{V}_k$", VIOLET_RAMP[4], (0, (5, 1.5, 1, 1.5))),
 ]
 
 
@@ -379,14 +379,14 @@ def fig_bounds(D):
           Line2D([], [], color=STYLE["Block greedy (Alg. 2)"][0], lw=1.25, marker="o", ms=3.4,
                  label="block greedy"),
           Line2D([], [], color=BLUE, lw=0.9, ls=(0, (5, 2)),
-                 label=r"greedy guarantee $\overline{V}_k^{\,1-(1-1/k)^k}$, Thm 2.7"),
+                 label=r"greedy guarantee $\overline{V}_k^{\,1-(1-1/k)^k}$, Thm 3.6"),
           Line2D([], [], color=GRAY, lw=1.0, ls=(0, (1, 1.4)), label="random $k$-set (median)"),
           Line2D([], [], color=INK, lw=0.9, ls=(0, (3, 1.5)), label=r"anti-greedy ($\geq\underline{V}_k$)"),
           Line2D([], [], color=INK, ls="none", marker="x", ms=4, label=r"$\underline{V}_k$ enumerated")]
     for key, lab, c, ls in BOUNDS:
         if key == "b9":
             hs.append(Line2D([], [], ls="none", marker="o", ms=3.2, mfc="white", mec=c, mew=1.0,
-                             label=r"bound (11) on $\underline{V}_k$"))
+                             label=r"bound (9) on $\underline{V}_k$"))
         else:
             hs.append(Line2D([], [], color=c, lw=1.15, ls=ls, label=f"bound {lab}"))
     fig.legend(handles=hs, loc="outside lower center", ncol=4, fontsize=6.8, handlelength=2.4,
